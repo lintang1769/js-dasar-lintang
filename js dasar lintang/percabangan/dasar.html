@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tugas If Else</title>
+  </head>
+  <body>
+    <script>
+     
+      // NO 1 
+      
+      let x1 = prompt("Masukkan angka (No 1)");
+      if (x1 % 2 == 1) {
+        alert("Bilangan ganjil");
+      } else {
+        alert("Bukan ganjil");
+      }
+
+
+    
+      // NO 2 
+     
+      let x2 = prompt("Masukkan angka (No 2)");
+      if (x2 > 0) {
+        alert("Bilangan positif");
+      } else {
+        alert("Bilangan negatif");
+      }
+
+
+      
+      // NO 3 
+    
+      let x3 = prompt("Masukkan angka pertama (No 3)");
+      let y3 = prompt("Masukkan angka kedua (No 3)");
+
+      if (Number(x3) > Number(y3)) {
+        alert(`${x3} lebih besar dari ${y3}`);
+      } else if (x3 == y3) {
+        alert("Keduanya sama besar");
+      } else {
+        alert(`${x3} lebih kecil dari ${y3}`);
+      }
+
+
+      
+      // NO 4 
+     
+      let a4 = prompt("Masukkan angka (No 4)");
+      let b4 = prompt("Masukkan angka kelipatannya (No 4)");
+
+      if (a4 % b4 == 0) {
+        alert("Benar, merupakan kelipatan");
+      } else {
+        alert("Salah, bukan kelipatan");
+      }
+
+
+      
+      // NO 5 
+     
+      let hari = prompt("Masukkan angka hari (1–7) (No 5)");
+
+      if (hari == 1) {
+        alert("Minggu");
+      } else if (hari == 2) {
+        alert("Senin");
+      } else if (hari == 3) {
+        alert("Selasa");
+      } else if (hari == 4) {
+        alert("Rabu");
+      } else if (hari == 5) {
+        alert("Kamis");
+      } else if (hari == 6) {
+        alert("Jumat");
+      } else if (hari == 7) {
+        alert("Sabtu");
+      } else {
+        alert("Tidak ada hari ke-" + hari);
+      }
+    </script>
+  </body>
+</html>

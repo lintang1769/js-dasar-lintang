@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>function</title>
+  </head>
+  <body>
+    <script>
+      console.log("=== Function Mengembalikan Nilai ===");
+      function showMessage() {
+        let message = "hello world";
+        console.log(message);
+      }
+      showMessage();
+
+
+      console.log("=== Function Return ===");
+      function sum(a, b) {
+        return a + b;
+      }
+      let result = sum(1, 2);
+      console.log("Hasil penjumlahan:", result);
+
+
+      console.log("=== Function Dengan Kondisi ===");
+      function checkAge(age) {
+        if (age >= 18) {
+          return true;
+        } else {
+          return false; // kita buat simple, tanpa confirm()
+        }
+      }
+
+      let age = 17;
+      console.log("Usia:", age, "=> Boleh masuk?", checkAge(age));
+
+
+      console.log("=== Function Kembalikan Angka Terkecil ===");
+      function showNumber(a, b) {
+        if (a < b) {
+          return a;
+        } else {
+          return b;
+        }
+      }
+
+      console.log("Angka lebih kecil dari 8 & 3:", showNumber(8, 3));
+
+
+      console.log("=== Function Expression ===");
+      let sayHi = function () {
+        console.log("hello dari function expression");
+      };
+      sayHi();
+
+
+      const Hello = function (nama) {
+        console.log("halo,", nama);
+      };
+      Hello("aini");
+
+
+      console.log("=== Function Declaration ===");
+      function sayHi2(nama) {
+        console.log(`halo, ${nama}`);
+      }
+      sayHi2("lintang");
+
+
+      console.log("=== Arrow Function ===");
+      const jumlah = (a, b) => {
+        return a + b;
+      };
+      console.log("Arrow function hasil:", jumlah(2, 1));
+    </script>
+  </body>
+</html>

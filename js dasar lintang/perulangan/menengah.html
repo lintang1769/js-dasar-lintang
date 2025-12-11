@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tugas Perulangan Gabungan</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    button {
+      padding: 10px 15px;
+      margin: 6px 0;
+      font-size: 16px;
+      background: #3498db;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 6px;
+    }
+    button:hover {
+      background: #2980b9;
+    }
+  </style>
+
+</head>
+<body>
+
+  <h2>Program Gabungan Perulangan</h2>
+
+  <button onclick="soal1()">NO 1 - Hitung Banyaknya Bilangan Ganjil</button><br>
+  <button onclick="soal2()">NO 2 - Jumlahkan Deret Bilangan Ganjil</button><br>
+  <button onclick="soal3()">NO 3 - Hitung Rata-Rata N Bilangan</button><br>
+  <button onclick="soal4()">NO 4 - Menu Luas Bangun Datar</button><br>
+
+  <p>Buka <b>Console</b> (CTRL + SHIFT + J) untuk melihat hasil beberapa soal.</p>
+
+  <script>
+
+    // ================================
+    // NO 1 - Hitung jumlah bilangan ganjil
+    // ================================
+    function soal1() {
+      let batasAwal = parseInt(prompt("Masukkan batas awal:"));
+      let batasAkhir = parseInt(prompt("Masukkan batas akhir:"));
+
+      let jumlah = 0;
+
+      for (let i = batasAwal; i <= batasAkhir; i++) {
+        if (i % 2 !== 0) {
+          jumlah++;
+        }
+      }
+
+      console.log("Banyaknya bilangan ganjil = " + jumlah);
+      alert("Cek console untuk hasilnya.");
+    }
+
+    // ================================
+    // NO 2 - Jumlah deret bilangan ganjil
+    // ================================
+    function soal2() {
+      let batasAwal = Number(prompt("Masukkan batas awal:"));
+      let batasAkhir = Number(prompt("Masukkan batas akhir:"));
+      let jumlah = 0;
+
+      let i = batasAwal;
+      while (i <= batasAkhir) {
+        if (i % 2 !== 0) {
+          jumlah += i;
+        }
+        i++;
+      }
+
+      console.info("Jumlah deret bilangan ganjil = " + jumlah);
+      alert("Cek console untuk melihat hasilnya.");
+    }
+
+    // ================================
+    // NO 3 - Hitung rata-rata N bilangan
+    // ================================
+    function soal3() {
+      let n = parseInt(prompt("Berapa banyak bilangan?"));
+      let total = 0;
+
+      for (let i = 1; i <= n; i++) {
+        let angka = parseFloat(prompt("Masukkan Bilangan ke-" + i + ":"));
+        total += angka;
+      }
+
+      let rata = total / n;
+      console.info("Rata-rata dari " + n + " bilangan = " + rata);
+      alert("Cek console untuk melihat rata-ratanya.");
+    }
+
+    // ================================
+    // NO 4 - Menu Luas Bangun Datar (do-while)
+    // ================================
+    function soal4() {
+      let pilihan;
+
+      do {
+        pilihan = prompt(
+          "MENU LUAS BANGUN DATAR\n" +
+          "1. Luas Segitiga\n" +
+          "2. Luas Persegi Panjang\n" +
+          "3. Keluar\n" +
+          "Masukkan pilihan:"
+        );
+
+        if (pilihan == "1") {
+          let alas = Number(prompt("Masukkan alas segitiga:"));
+          let tinggi = Number(prompt("Masukkan tinggi segitiga:"));
+          let luas = 0.5 * alas * tinggi;
+          console.log("Luas Segitiga = " + luas);
+        } 
+        else if (pilihan == "2") {
+          let panjang = Number(prompt("Masukkan panjang:"));
+          let lebar = Number(prompt("Masukkan lebar:"));
+          let luas = panjang * lebar;
+          console.log("Luas Persegi Panjang = " + luas);
+        }
+
+      } while (pilihan != "3");
+
+      alert("Program selesai.");
+    }
+
+  </script>
+
+</body>
+</html>

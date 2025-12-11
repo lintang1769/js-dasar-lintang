@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Latihan Perulangan</title>
+</head>
+<body>
+<script>
+
+    // NO 1 - Hitung Banyak Bilangan Ganjil
+    let batasAwal1 = parseInt(prompt("NO 1\nMasukkan batas awal:"));
+    let batasAkhir1 = parseInt(prompt("Masukkan batas akhir:"));
+    let jumlahGanjil = 0;
+
+    for (let i = batasAwal1; i <= batasAkhir1; i++) {
+        if (i % 2 !== 0) {
+            jumlahGanjil++;
+        }
+    }
+
+    console.log("Banyaknya bilangan ganjil = " + jumlahGanjil);
+
+
+
+    // NO 2 - Jumlah Deret Ganjil (While)
+    let batasAwal2 = Number(prompt("\nNO 2\nMasukkan batas awal:"));
+    let batasAkhir2 = Number(prompt("Masukkan batas akhir:"));
+    let i2 = batasAwal2;
+    let jumlahDeret = 0;
+
+    while (i2 <= batasAkhir2) {
+        if (i2 % 2 !== 0) {
+            jumlahDeret += i2;
+        }
+        i2++;
+    }
+
+    console.log("Jumlah deret bilangan ganjil = " + jumlahDeret);
+
+
+
+    // NO 3 - Rata-rata
+    let n = parseInt(prompt("\nNO 3\nMasukkan jumlah bilangan:"));
+    let total = 0;
+
+    for (let i = 1; i <= n; i++) {
+        let angka = parseFloat(prompt("Masukkan bilangan ke-" + i + ":"));
+        total += angka;
+    }
+
+    let rata = total / n;
+    console.log("Rata-rata dari " + n + " bilangan adalah = " + rata);
+
+
+
+    // NO 4 - Menu Luas Bangun
+    let pilihan;
+
+    do {
+        pilihan = prompt(
+            "\nNO 4\nMenu:\n1. Luas Segitiga\n2. Luas Persegi Panjang\n3. Keluar\nMasukkan pilihan:"
+        );
+
+        if (pilihan == "1") {
+            let alas = Number(prompt("Masukkan alas segitiga:"));
+            let tinggi = Number(prompt("Masukkan tinggi segitiga:"));
+            let luas = 0.5 * alas * tinggi;
+            console.log("Luas Segitiga = " + luas);
+
+        } else if (pilihan == "2") {
+            let panjang = Number(prompt("Masukkan panjang persegi panjang:"));
+            let lebar = Number(prompt("Masukkan lebar persegi panjang:"));
+            let luas = panjang * lebar;
+            console.log("Luas Persegi Panjang = " + luas);
+        }
+
+    } while (pilihan != "3");
+
+
+
+    // Latihan Perulangan WHILE
+    let i3 = 0;
+    while (i3 < 5) {
+        alert(i3);
+        i3++;
+    }
+
+    // Latihan Perulangan FOR
+    for (let i = 0; i < 3; i++) {
+        alert(i);
+    }
+
+</script>
+</body>
+</html>

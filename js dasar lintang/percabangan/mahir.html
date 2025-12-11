@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tugas Waktu & Parkir</title>
+  </head>
+  <body>
+    <script>
+      // =============================
+      // NO 1 : Lama Kerja (Format 1–12)
+      // =============================
+      let jam_masuk = parseInt(prompt("Jam masuk kerja (1–12):"));
+      let jam_keluar = parseInt(prompt("Jam keluar kerja (1–12):"));
+      let lama_kerja = 0;
+
+      if (jam_masuk < jam_keluar) {
+        lama_kerja = jam_keluar - jam_masuk;
+      } else if (jam_masuk > jam_keluar) {
+        // melewati jam 12 (putaran waktu)
+        lama_kerja = (12 - jam_masuk) + jam_keluar;
+      } else {
+        lama_kerja = 12; // masuk dan keluar sama → 12 jam
+      }
+
+      alert(`Lama kerja adalah ${lama_kerja} jam.`);
+
+
+
+      // =============================
+      // NO 2 : Tarif Parkir
+      // =============================
+      let jm = parseInt(prompt("Jam masuk parkir (1–12):"));
+      let jk = parseInt(prompt("Jam keluar parkir (1–12):"));
+      let lama_parkir = 0;
+
+      const tarif_awal = 1500;   // tarif 2 jam pertama
+      let tarif_akhir = 0;
+
+      if (jm < jk) {
+        lama_parkir = jk - jm;
+      } else if (jm > jk) {
+        lama_parkir = (12 - jm) + jk;
+      } else {
+        lama_parkir = 12;
+      }
+
+      if (lama_parkir <= 2) {
+        tarif_akhir = tarif_awal;
+      } else {
+        let tambahan_jam = lama_parkir - 2;
+        tarif_akhir = tarif_awal + (tambahan_jam * 1000);
+      }
+
+      alert(`Lama parkir = ${lama_parkir} jam. Tarif = Rp ${tarif_akhir}`);
+
+
+
+      // =============================
+      // NO 3 : Selisih Jam & Menit
+      // =============================
+      let jm_jam = parseInt(prompt("Jam masuk (jam):"));
+      let jm_menit = parseInt(prompt("Jam masuk (menit):"));
+      let jk_jam = parseInt(prompt("Jam keluar (jam):"));
+      let jk_menit = parseInt(prompt("Jam keluar (menit):"));
+
+      let total_masuk = (jm_jam * 60) + jm_menit;
+      let total_keluar = (jk_jam * 60) + jk_menit;
+
+      // kalau keluar lebih kecil → lewat tengah malam
+      if (total_keluar < total_masuk) {
+        total_keluar += 24 * 60;
+      }
+
+      let selisih = total_keluar - total_masuk;
+      let hasil_jam = Math.floor(selisih / 60);
+      let hasil_menit = selisih % 60;
+
+      alert(`Lama waktu: ${hasil_jam} jam ${hasil_menit} menit.`);
+
+
+
+      // =============================
+      // NO 5 : Jumlah Mobil (1 mobil isi 7 orang)
+      // =============================
+      let x = parseInt(prompt("Masukkan jumlah peserta:"));
+      let jumlah_mobil = 0;
+
+      if (x % 7 == 0) {
+        jumlah_mobil = x / 7;
+      } else {
+        jumlah_mobil = Math.floor(x / 7) + 1;
+      }
+
+      alert(`Jumlah mobil yang diperlukan = ${jumlah_mobil}`);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>javascript</title>
+</head>
+<body>
+    <script>
+        console.log("=== Penjumlahan Variabel ===");
+        let a = 12;
+        let b = 10;
+        let total = a + b;
+        console.log("total:", total);
+
+        let c = 5;
+        let subtotal = total + c;
+        console.log("subtotal:", subtotal);
+
+
+
+        console.log("=== Console Output ===");
+        console.info("saya sedang belajar");
+        console.log("saya sedang berada di kelas");
+        console.warn("ini warning");
+        console.error("ini error");
+
+
+
+        console.log("=== Template Literal ===");
+        const namaDepan = "Safirah";
+        const namaBelakang = "Almira";
+        const umur = "16";
+
+        const sapa = `Halo, nama saya ${namaDepan} ${namaBelakang}. Umur saya ${umur} tahun.`;
+        console.info(sapa);
+
+
+
+        console.log("=== Konversi String ke Number ===");
+        const nilai1 = parseInt("1");
+        const nilai2 = 1;
+
+        document.writeln(`<p> parseInt('1.9') = ${parseInt('1.9')} </p>`);
+        document.writeln(`<p> parseFloat('1.9') = ${parseFloat('1.9')} </p>`);
+        document.writeln(`<p> Number('1.9') = ${Number('1.9')} </p>`);
+
+        const gabungString = nilai1.toString() + nilai2.toString();
+        document.writeln(`<p> Gabung String = ${gabungString} </p>`);
+
+
+
+        console.log("=== Hasil Error Number ===");
+        document.writeln(`<p> parseInt("text") = ${parseInt("text")} </p>`);
+        document.writeln(`<p> parseFloat("1.9text") = ${parseFloat("1.9text")} </p>`);
+        document.writeln(`<p> Number("1x") = ${Number("1x")} </p>`);
+        document.writeln(`<p> Number("10hehe") = ${Number("10hehe")} </p>`);
+        document.writeln(`<p> Number("text") = ${Number("text")} </p>`);
+
+
+
+        console.log("=== isNaN ===");
+        document.writeln(`<p> isNaN("1.9text") = ${isNaN("1.9text")} </p>`);
+        document.writeln(`<p> isNaN("1.abc123") = ${isNaN("1.abc123")} </p>`);
+        document.writeln(`<p> isNaN("text") = ${isNaN("text")} </p>`);
+
+
+
+        console.log("=== Prompt dan Confirm ===");
+        let umurUser = prompt("berapa umur kamu?", 16);
+        console.info("Umur pengguna:", umurUser);
+
+        let tanya = confirm("apakah kamu seorang pelajar?");
+        console.info("Pelajar?", tanya);
+
+        let nama = prompt("siapa nama kamu?");
+        console.info("Nama pengguna:", nama);
+        document.writeln(`<p>Nama kamu: ${nama}</p>`);
+
+
+
+        console.log("=== Percabangan If ===");
+
+        if ("0") {
+            alert("hello");
+        }
+
+        let x = prompt("masukkan angka:");
+        if (x > 0) {
+            alert("bilangan positif");
+        } else {
+            alert("bilangan negatif");
+        }
+
+
+        let tahun = prompt("sekarang tahun berapa?");
+        if (tahun > 2025) {
+            alert("salah");
+        } else if (tahun < 2025) {
+            alert("salah juga");
+        } else {
+            alert("benar");
+        }
+    </script>
+</body>
+</html>

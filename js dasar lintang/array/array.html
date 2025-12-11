@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>array</title>
+  </head>
+  <body>
+    <script>
+      // ARRAY DASAR
+      let buah = ["apel", "jeruk", "mangga"];
+
+      console.log("=== Akses Index ===");
+      console.log(buah[0]); // apel
+      console.log(buah[1]); // jeruk
+      console.log(buah[2]); // mangga
+
+
+      // ARRAY DENGAN BERBAGAI TIPE DATA
+      let arr = [
+        "apel",
+        { nama: "aler" },
+        true,
+        function () {
+          console.log("hai");
+        },
+      ];
+
+      console.log("=== Array Beragam Tipe ===");
+      console.log(arr[1].nama); // aler
+      arr[3](); // menjalankan function
+
+
+      // ARRAY METHOD - TAMBAH & HAPUS DATA
+      let hewan = ["kucing", "anjing"];
+      hewan.push("kelinci"); // tambah di akhir
+      hewan.pop(); // hapus terakhir
+      hewan.unshift("burung"); // tambah di awal
+      hewan.shift(); // hapus pertama
+
+      console.log("=== Array Hewan ===");
+      console.log(hewan);
+
+
+      // MENGGABUNGKAN & MEMOTONG ARRAY
+      let a = [1, 2, 3];
+      let b = [4, 5];
+      let gabung = a.concat(b);
+
+      console.log("=== Gabungan Array ===");
+      console.log(gabung);
+
+      let buah2 = ["apel", "mangga", "jeruk", "pisang"];
+      let potong = buah2.slice(1, 3);
+
+      console.log("=== Slice Buah ===");
+      console.log(potong);
+
+
+      // PENCARIAN DAN PENGURUTAN
+      let angka = [10, 5, 20, 1];
+      console.log("Index 20:", angka.indexOf(20));
+      console.log("Apakah 15 ada?:", angka.includes(15));
+
+      angka.sort(); // sort asc (string base)
+      console.log("Sort:", angka);
+
+      angka.reverse(); // urut balik
+      console.log("Reverse:", angka);
+
+
+      // TAMPILKAN ARRAY DENGAN LOOPING
+      let siswa = ["andi", "budi", "citra"];
+      console.log("=== Daftar siswa (for) ===");
+      for (let i = 0; i < siswa.length; i++) {
+        console.log(siswa[i]);
+      }
+
+      console.log("=== Daftar siswa (forEach) ===");
+      siswa.forEach(function (nama, index) {
+        console.log(index + 1 + ". " + nama);
+      });
+    </script>
+  </body>
+</html>

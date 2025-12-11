@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gabungan Latihan While Do While</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    button {
+      padding: 10px 15px;
+      margin: 6px 0;
+      font-size: 16px;
+      background: #3498db;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #2980b9;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Program Gabungan While & Do While</h2>
+
+  <button onclick="soal1()">NO 1 - Tampilkan 1 sampai N</button><br>
+  <button onclick="soal2()">NO 2 - Tampilkan dari angka awal sampai akhir</button><br>
+  <button onclick="soal3()">NO 3 - Tampilkan angka ganjil (while)</button><br>
+  <button onclick="soal4()">NO 4 - Tampilkan kelipatan 5 (do while)</button><br>
+
+  <p>Buka <b>Console</b> (CTRL + SHIFT + J) untuk melihat hasilnya.</p>
+
+  <script>
+
+    // ================================
+    // NO 1 - Cetak 1 sampai N
+    // ================================
+    function soal1() {
+      let n = Number(prompt("Masukkan angka N"));
+      let i = 1;
+
+      while (i <= n) {
+        console.log(i);
+        i++;
+      }
+    }
+
+    // ================================
+    // NO 2 - Cetak dari angka awal sampai akhir
+    // ================================
+    function soal2() {
+      let i = Number(prompt("Masukkan angka awal"));
+      let n = Number(prompt("Masukkan angka akhir"));
+
+      while (i <= n) {
+        console.log(i);
+        i++;
+      }
+    }
+
+    // ================================
+    // NO 3 - Cetak bilangan ganjil di range
+    // ================================
+    function soal3() {
+      let batasAwal = Number(prompt("Masukkan batas awal"));
+      let batasAkhir = Number(prompt("Masukkan batas akhir"));
+
+      let i = batasAwal;
+
+      while (i <= batasAkhir) {
+        if (i % 2 === 1) {
+          console.log(i);
+        }
+        i++;
+      }
+    }
+
+    // ================================
+    // NO 4 - Cetak kelipatan 5
+    // ================================
+    function soal4() {
+      let batasAwal = Number(prompt("Masukkan batas awal"));
+      let batasAkhir = Number(prompt("Masukkan batas akhir"));
+
+      let i = batasAwal;
+
+      do {
+        if (i % 5 === 0) {
+          console.log(i);
+        }
+        i++;
+      } while (i <= batasAkhir);
+    }
+
+  </script>
+</body>
+</html>

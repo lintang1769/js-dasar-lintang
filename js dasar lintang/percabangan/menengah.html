@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>menengah</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    button {
+      margin: 5px 0;
+      padding: 10px 15px;
+      border-radius: 6px;
+      border: none;
+      background: #3498db;
+      color: white;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover {
+      background: #2980b9;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Program Gabungan Soal 1 - 6</h2>
+
+  <button onclick="soal1()">NO 1 - Cari Angka Terbesar (2 angka)</button><br>
+  <button onclick="soal2()">NO 2 - Jenis Akar Diskriminan</button><br>
+  <button onclick="soal3()">NO 3 - Nilai Akhir + Grade</button><br>
+  <button onclick="soal4()">NO 4 - Angka Terbesar (3 angka)</button><br>
+  <button onclick="soal5()">NO 5 - Menentukan Kuadran Titik</button><br>
+  <button onclick="soal6()">NO 6 - Hitung Total Hari Berjalan</button><br>
+
+  <script>
+    // ================================
+    // NO 1
+    // ================================
+    function soal1() {
+      let x = Number(prompt("Masukkan angka x"));
+      let y = Number(prompt("Masukkan angka y"));
+
+      if (x > y) {
+        alert(`${x} paling besar`);
+      } else if (x == y) {
+        alert(`Sama besar`);
+      } else {
+        alert(`${y} paling besar`);
+      }
+    }
+
+    // ================================
+    // NO 2
+    // ================================
+    function soal2() {
+      let a = Number(prompt("angka a: "));
+      let b = Number(prompt("angka b: "));
+      let c = Number(prompt("nilai konstanta c: "));
+
+      let D = b ** 2 - 4 * a * c;
+
+      if (D > 0) {
+        alert("Akar real berbeda");
+      } else if (D == 0) {
+        alert("Akar real sama");
+      } else {
+        alert("Akar imajiner");
+      }
+    }
+
+    // ================================
+    // NO 3
+    // ================================
+    function soal3() {
+      let uts = Number(prompt("nilai UTS"));
+      let uas = Number(prompt("nilai UAS"));
+      let tugas = Number(prompt("nilai Tugas"));
+
+      let NA = 0.35 * uts + 0.45 * uas + 0.20 * tugas;
+
+      if (NA >= 80) {
+        alert("A");
+      } else if (NA >= 70) {
+        alert("B");
+      } else if (NA >= 50) {
+        alert("C");
+      } else if (NA >= 40) {
+        alert("D");
+      } else {
+        alert("E");
+      }
+    }
+
+    // ================================
+    // NO 4
+    // ================================
+    function soal4() {
+      let x = Number(prompt("Masukkan angka x"));
+      let y = Number(prompt("Masukkan angka y"));
+      let z = Number(prompt("Masukkan angka z"));
+
+      let terbesar = x;
+
+      if (y > terbesar) terbesar = y;
+      if (z > terbesar) terbesar = z;
+
+      alert(`${terbesar} adalah angka paling besar`);
+    }
+
+    // ================================
+    // NO 5
+    // ================================
+    function soal5() {
+      let x = Number(prompt("Masukkan titik x"));
+      let y = Number(prompt("Masukkan titik y"));
+
+      if (x === 0 && y === 0) {
+        alert("Berada di titik pusat");
+      } else if (x === 0) {
+        alert("Berada di sumbu Y");
+      } else if (y === 0) {
+        alert("Berada di sumbu X");
+      } else if (x > 0 && y > 0) {
+        alert("Kuadran I");
+      } else if (x < 0 && y > 0) {
+        alert("Kuadran II");
+      } else if (x < 0 && y < 0) {
+        alert("Kuadran III");
+      } else {
+        alert("Kuadran IV");
+      }
+    }
+
+    // ================================
+    // NO 6
+    // ================================
+    function soal6() {
+      let bulan = Number(prompt("Masukkan nomor bulan (1-12)"));
+      let tanggal = Number(prompt("Masukkan tanggal"));
+
+      let hariDalamBulan = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+
+      let totalHari = tanggal;
+
+      for (let i = 0; i < bulan - 1; i++) {
+        totalHari += hariDalamBulan[i];
+      }
+
+      alert(`Total hari berjalan dalam tahun: ${totalHari}`);
+    }
+  </script>
+
+</body>
+</html>
